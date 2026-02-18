@@ -1,0 +1,10 @@
+{
+    "version": 3,
+    "file": "auth.routes.js",
+    "sourceRoot": "",
+    "sources": [
+        "../../src/routes/auth.routes.ts"
+    ],
+    "names": [],
+    "mappings": "AAAA,OAAO,EAAE,MAAM,EAAE,MAAM,SAAS,CAAC;AACjC,OAAO,EAAE,KAAK,EAAE,QAAQ,EAAE,MAAM,EAAE,MAAM,mCAAmC,CAAC;AAE5E,MAAM,MAAM,GAAG,MAAM,EAAE,CAAC;AAExB,MAAM,CAAC,IAAI,CAAC,WAAW,EAAE,QAAQ,CAAC,CAAC;AACnC,MAAM,CAAC,IAAI,CAAC,QAAQ,EAAE,KAAK,CAAC,CAAC;AAC7B,MAAM,CAAC,IAAI,CAAC,SAAS,EAAE,MAAM,CAAC,CAAC;AAE/B,eAAe,MAAM,CAAC"
+}
