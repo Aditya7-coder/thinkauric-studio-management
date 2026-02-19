@@ -245,7 +245,7 @@ export default function DashboardPage() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
 
                         <Link
-                            href="/schedule"
+                            href="/dashboard/book-class"
                             className="group bg-gray-800/30 hover:bg-gray-800/50 p-6 rounded-xl border border-gray-700 hover:border-blue-500 transition-all duration-200"
                         >
                             <div className="flex items-center justify-between mb-3">
@@ -259,7 +259,7 @@ export default function DashboardPage() {
                         </Link>
 
                         <Link
-                            href="/billing"
+                            href="/dashboard/my-billing"
                             className="group bg-gray-800/30 hover:bg-gray-800/50 p-6 rounded-xl border border-gray-700 hover:border-green-500 transition-all duration-200"
                         >
                             <div className="flex items-center justify-between mb-3">
@@ -273,7 +273,7 @@ export default function DashboardPage() {
                         </Link>
 
                         <Link
-                            href="/profile"
+                            href="/dashboard/my-profile"
                             className="group bg-gray-800/30 hover:bg-gray-800/50 p-6 rounded-xl border border-gray-700 hover:border-purple-500 transition-all duration-200"
                         >
                             <div className="flex items-center justify-between mb-3">

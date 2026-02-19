@@ -80,6 +80,7 @@
 
 import { createContext, useContext, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
 
 type User = {
     _id: string;
@@ -102,6 +103,7 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
     const [user, setUser] = useState<User | null>(null);
     const [loading, setLoading] = useState(true);
     const router = useRouter();
+    const pathname = usePathname();
 
     const fetchMe = async () => {
         try {
@@ -185,9 +187,21 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
         await fetchMe();
     };
 
+
+
     useEffect(() => {
         fetchMe();
     }, []);
+
+    useEffect(() => {
+        const publicRoutes = ['/login', '/register'];
+
+        const isInviteRoute = pathname?.startsWith('/invite');
+
+        if (!loading && !user && !publicRoutes.includes(pathname) && !isInviteRoute) {
+            router.push('/login');
+        }
+    }, [loading, user, pathname]);
 
     return (
         <AuthContext.Provider value={{ user, loading, logout, refresh }}>

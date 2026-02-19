@@ -24,7 +24,8 @@ import {
     Package,
     FileText,
     QrCode,
-    BarChart
+    BarChart,
+    Upload
 } from "lucide-react";
 
 type Props = {
@@ -47,54 +48,6 @@ export default function AppLayout({
     const [userMenuOpen, setUserMenuOpen] = useState(false);
     const [openDropdown, setOpenDropdown] = useState<string | null>(null);
 
-
-
-
-    // const navItems = [
-    //     // Dashboard - everyone sees
-    //     // { name: "Dashboard", href: "/dashboard", icon: <Home className="h-5 w-5" /> },
-
-    //     ...(role !== "SUPER_ADMIN" ? [
-    //         { name: "Dashboard", href: "/dashboard", icon: <Home className="h-5 w-5" /> },
-    //     ] : []),
-
-    //     // SUPER ADMIN navigation (ONLY for role = "SUPER_ADMIN")
-
-    //     ... (role === "SUPER_ADMIN" ? [
-    //         { name: "Dashboard", href: "/super-admin", icon: <Home className="h-5 w-5" /> },
-    //         // { name: "All Users", href: "/admin/users", icon: <Shield className="h-5 w-5" /> },
-    //         // { name: "Analytics", href: "/admin/analytics", icon: <BarChart className="h-5 w-5" /> },
-    //         { name: "All Users", href: "/super-admin/users", icon: <Shield className="h-5 w-5" /> },
-    //         { name: "Analytics", href: "/super-admin/analytics", icon: <BarChart className="h-5 w-5" /> },
-
-    //     ] : []),
-    //     // ADMIN navigation
-    //     ...(role === "ADMIN" ? [
-    //         { name: "Members", href: "/admin/members", icon: <Users className="h-5 w-5" /> },
-    //         { name: "Calendar", href: "/admin/calendar", icon: <Calendar className="h-5 w-5" /> },
-    //         { name: "Products", href: "/admin/products", icon: <Package className="h-5 w-5" /> },
-    //         { name: "Signup Forms", href: '/admin/signup-forms', icon: <FileText className="h-5 w-5" /> },
-    //         { name: "Payments", href: "/admin/payments", icon: <CreditCard className="h-5 w-5" /> },
-    //         { name: "Admin Panel", href: "/admin", icon: <Shield className="h-5 w-5" /> },
-    //     ] : []),
-
-    //     // MEMBER navigation
-    //     ...(role === "MEMBER" ? [
-    //         { name: "My QR Code", href: "/dashboard/qr", icon: <QrCode className="h-5 w-5" /> },
-    //         { name: "Class Schedule", href: "/dashboard/calendar", icon: <Calendar className="h-5 w-5" /> },
-    //         { name: "Payments", href: "/dashboard/payments", icon: <CreditCard className="h-5 w-5" /> },
-    //         { name: "My Waivers", href: "/dashboard/waivers", icon: <FileText className="h-5 w-5" /> },
-    //     ] : []),
-
-    //     // TRAINER navigation
-    //     ...(role === "TRAINER" ? [
-    //         // { name: "Schedule", href: "/schedule", icon: <Calendar className="h-5 w-5" /> },
-    //         { name: "My Schedule", href: "/dashboard/trainer/schedule", icon: <Calendar className="h-5 w-5" /> },
-    //     ] : []),
-
-    //     // Settings - everyone sees
-    //     { name: "Settings", href: "/settings", icon: <Settings className="h-5 w-5" /> },
-    // ];
 
 
 
@@ -122,6 +75,7 @@ export default function AppLayout({
                     { name: "Products", href: "/admin/products", icon: <Package className="h-4 w-4" /> },
                     { name: "Signup Forms", href: "/admin/signup-forms", icon: <FileText className="h-4 w-4" /> },
                     { name: "Payments", href: "/admin/payments", icon: <CreditCard className="h-4 w-4" /> },
+                    { name: "Import Members", href: "/admin/import", icon: <Upload className="h-4 w-4" /> },
                 ]
             },
             {
@@ -140,6 +94,9 @@ export default function AppLayout({
             { name: "Dashboard", href: "/dashboard", icon: <Home className="h-5 w-5" /> },
             { name: "Members", href: "/admin/members", icon: <Users className="h-5 w-5" /> },
             { name: "Calendar", href: "/admin/calendar", icon: <Calendar className="h-5 w-5" /> },
+            { name: "Book a Class", href: "/dashboard/book-class", icon: <Calendar className="h-5 w-5" /> },
+            { name: "My Billing", href: "/dashboard/my-billing", icon: <CreditCard className="h-5 w-5" /> },
+            { name: "My Profile", href: "/dashboard/my-profile", icon: <User className="h-5 w-5" /> },
             { name: "Settings", href: "/settings", icon: <Settings className="h-5 w-5" /> },
         ];
     }

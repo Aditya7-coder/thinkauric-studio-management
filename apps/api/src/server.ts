@@ -13,6 +13,7 @@ import memberRoutes from "./routes/member.routes";
 import userRoutes from "./routes/user.routes";
 import classRoutes from "./routes/class.routes";
 import checkinRoutes from "./routes/checkin.routes";
+import importRoutes from './routes/import.routes';
 
 
 dotenv.config();
@@ -39,6 +40,7 @@ app.use("/api/members", memberRoutes);
 app.use("/api/users", userRoutes);
 app.use("/api/classes", classRoutes);
 app.use("/api/checkins", checkinRoutes);
+app.use('/api/import', importRoutes);
 
 
 app.listen(process.env.PORT, () =>

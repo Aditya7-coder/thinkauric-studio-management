@@ -1176,7 +1176,7 @@ export default function AdminCalendarPage() {
             }
         ]);
 
-        toast.info('Using demo trainers. Add real trainers in Members section.');
+        // toast.info('Using demo trainers. Add real trainers in Members section.');
     };
 
 

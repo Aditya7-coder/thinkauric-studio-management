@@ -101,7 +101,7 @@ export default function MemberDashboard({ user }: MemberDashboardProps) {
                             <CardContent className="space-y-3">
                                 <Button
                                     className="w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 border-0"
-                                    onClick={() => router.push('/schedule')}
+                                    onClick={() => router.push('/dashboard/book-class')}
                                 >
                                     <Calendar className="mr-2 h-4 w-4" />
                                     Book a Class
@@ -109,7 +109,7 @@ export default function MemberDashboard({ user }: MemberDashboardProps) {
                                 <Button
                                     variant="outline"
                                     className="w-full border-gray-600 text-gray-300 hover:bg-gray-700"
-                                    onClick={() => router.push('/billing')}
+                                    onClick={() => router.push('/dashboard/my-billing')}
                                 >
                                     <CreditCard className="mr-2 h-4 w-4" />
                                     Manage Billing
